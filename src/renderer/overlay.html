@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: d4icon:; style-src 'self' 'unsafe-inline'; script-src 'self';" />
+  <title>D4 HUD</title>
+  <link rel="stylesheet" href="theme.css" />
+  <link rel="stylesheet" href="overlay.css" />
+</head>
+<body>
+  <div id="bar" class="bar">
+    <div id="drag" class="drag" title="Mover"></div>
+    <button id="btnBuild" class="build" title="Build">
+      <span id="clsIcon" class="cls"></span>
+      <span class="build-text">
+        <span id="buildName" class="build-name serif">—</span>
+        <span id="variantName" class="variant">—</span>
+      </span>
+    </button>
+    <button id="btnVariant" class="ibtn mini" title="Próxima variante"></button>
+    <div class="sep"></div>
+    <button id="btnScan" class="ibtn" title="Leitor no hover (Alt+S)"></button>
+    <button id="btnSound" class="ibtn" title="Som (Alt+M)"></button>
+    <button id="lastChip" class="last" title="Último item"></button>
+    <button id="btnHub" class="ibtn" title="Painel"></button>
+    <button id="btnLock" class="ibtn" title="Travar posição"></button>
+  </div>
+  <script src="common.js"></script>
+  <script src="overlay.js"></script>
+</body>
+</html>

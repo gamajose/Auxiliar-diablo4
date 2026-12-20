@@ -1,0 +1,79 @@
+:root {
+  --bg: #0b0907;
+  --bg-2: #120e0b;
+  --panel: #17120e;
+  --panel-2: #1e1813;
+  --panel-3: #261e17;
+  --line: rgba(222, 196, 160, 0.10);
+  --line-2: rgba(222, 196, 160, 0.18);
+  --text: #ece2d2;
+  --text-2: #b9ab97;
+  --muted: #7d7062;
+  --blood: #b4261d;
+  --blood-2: #e0412f;
+  --ember: #ef8a3c;
+  --gold: #d8b77a;
+  --perfect: #f5c04a;
+  --upgrade: #39e08a;
+  --good: #9bd65f;
+  --keep: #ef8a3c;
+  --trash: #7d7268;
+  --mythic: #c79bff;
+  --rare: #f2d553;
+  --magic: #7f9bff;
+  --set: #4fd27a;
+  --serif: 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --sans: 'Segoe UI', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { font-family: var(--sans); color: var(--text); -webkit-font-smoothing: antialiased; user-select: none; }
+
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+input, select { font: inherit; color: inherit; }
+
+.ic { display: inline-flex; width: 18px; height: 18px; flex: none; }
+.ic svg { width: 100%; height: 100%; }
+
+.serif { font-family: var(--serif); }
+
+/* Icon button: square, visible state, tooltip via title only */
+.ibtn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; border-radius: 9px;
+  color: var(--text-2); background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--line);
+  transition: background .15s, color .15s, border-color .15s, transform .1s;
+}
+.ibtn:hover { color: var(--text); background: rgba(255, 255, 255, 0.07); border-color: var(--line-2); }
+.ibtn:active { transform: scale(.94); }
+.ibtn.on { color: #120c08; background: var(--ember); border-color: var(--ember); }
+.ibtn.off { color: var(--muted); }
+.ibtn.danger:hover { color: #fff; background: var(--blood); border-color: var(--blood-2); }
+.ibtn .ic { width: 18px; height: 18px; }
+
+.v-perfect { color: var(--perfect); }
+.v-upgrade { color: var(--upgrade); }
+.v-good { color: var(--good); }
+.v-keep { color: var(--keep); }
+.v-trash { color: var(--trash); }
+.v-unknown { color: var(--muted); }
+
+.r-Normal { color: #d6d0c4; }
+.r-Magic { color: var(--magic); }
+.r-Rare { color: var(--rare); }
+.r-Legendary { color: var(--ember); }
+.r-Set { color: var(--set); }
+.r-Unique { color: var(--gold); }
+.r-Mythic, .r-MythicUnique { color: var(--mythic); }
+
+.kbd {
+  display: inline-flex; align-items: center; justify-content: center; min-width: 26px; height: 24px; padding: 0 7px;
+  border-radius: 6px; background: #241c16; border: 1px solid var(--line-2); border-bottom-width: 2px;
+  font-size: 12px; font-weight: 600; color: var(--text);
+}
+
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-thumb { background: #33281f; border-radius: 9px; border: 2px solid transparent; background-clip: padding-box; }
+::-webkit-scrollbar-track { background: transparent; }
