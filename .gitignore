@@ -1,0 +1,4 @@
+node_modules/
+*.log
+src/core/data/raw/
+.cache/
