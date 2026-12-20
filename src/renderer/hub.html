@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: file: d4icon: https://cdn.mobalytics.gg; style-src 'self' 'unsafe-inline'; script-src 'self';" />
+  <title>D4 Build HUD</title>
+  <link rel="stylesheet" href="theme.css" />
+  <link rel="stylesheet" href="hub.css" />
+</head>
+<body>
+  <div class="app">
+    <nav class="rail">
+      <div class="brand serif">D4</div>
+      <button class="tabbtn" data-tab="build" title="Build"></button>
+      <button class="tabbtn" data-tab="drops" title="Drops"></button>
+      <button class="tabbtn" data-tab="sets" title="Sets"></button>
+      <button class="tabbtn" data-tab="import" title="Importar"></button>
+      <div class="rail-fill"></div>
+      <button class="tabbtn" data-tab="reader" title="Leitor"></button>
+      <button class="tabbtn" data-tab="settings" title="Ajustes"></button>
+    </nav>
+
+    <main class="main">
+      <!-- BUILD -->
+      <section id="tab-build" class="tab">
+        <header class="bhead">
+          <div id="bClass" class="emblem serif"></div>
+          <div class="bhead-text">
+            <div id="bName" class="bname serif"></div>
+            <div id="bSub" class="bsub"></div>
+          </div>
+          <div id="bVariants" class="segmented"></div>
+          <button id="bLink" class="ibtn" title="Abrir guia"></button>
+        </header>
+        <div id="bSkills" class="skills"></div>
+        <div class="bbody">
+          <div id="bDoll" class="doll"></div>
+          <aside id="bDetail" class="detail"></aside>
+        </div>
+        <div id="bEmpty" class="empty-big hidden"></div>
+      </section>
+
+      <!-- DROPS -->
+      <section id="tab-drops" class="tab">
+        <div class="toolbar">
+          <div id="fVerdicts" class="chips"></div>
+          <div class="tsep"></div>
+          <div id="fFamilies" class="chips"></div>
+          <div class="search">
+            <span id="fSearchIc"></span>
+            <input id="fSearch" type="text" spellcheck="false" />
+          </div>
+          <button id="dClear" class="ibtn danger" title="Limpar histórico"></button>
+        </div>
+        <div class="dbody">
+          <div id="dList" class="dlist"></div>
+          <aside id="dDetail" class="detail"></aside>
+        </div>
+      </section>
+
+      <!-- SETS -->
+      <section id="tab-sets" class="tab">
+        <div id="sGrid" class="sgrid"></div>
+      </section>
+
+      <!-- IMPORT -->
+      <section id="tab-import" class="tab">
+        <div class="importer">
+          <div class="srcs">
+            <span class="src mx">maxroll</span>
+            <span class="src mb">mobalytics</span>
+          </div>
+          <div class="urlbox">
+            <span id="iLinkIc" class="urlic"></span>
+            <input id="iUrl" type="text" spellcheck="false" placeholder="https://" />
+            <button id="iPaste" class="ibtn" title="Colar"></button>
+            <button id="iGo" class="gobtn" title="Importar"></button>
+          </div>
+          <div id="iStatus" class="istatus"></div>
+        </div>
+        <div id="iList" class="blist"></div>
+      </section>
+
+      <!-- READER -->
+      <section id="tab-reader" class="tab">
+        <div class="toolbar">
+          <button id="rScan" class="gobtn wide" title="Ler agora (Alt+D)"></button>
+          <div id="rStats" class="rstats"></div>
+        </div>
+        <div class="rbody">
+          <div class="rleft">
+            <div id="rShot" class="rshot"></div>
+            <div id="rTips" class="rtips"></div>
+          </div>
+          <div id="rLines" class="rlines"></div>
+        </div>
+      </section>
+
+      <!-- SETTINGS -->
+      <section id="tab-settings" class="tab">
+        <div id="setGrid" class="setgrid"></div>
+      </section>
+    </main>
+  </div>
+  <script src="common.js"></script>
+  <script src="hub.js"></script>
+</body>
+</html>
