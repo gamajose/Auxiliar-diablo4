@@ -1,6 +1,6 @@
 {
   "name": "d4-build-hud",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Diablo IV Build Companion HUD: importa builds (Maxroll/Mobalytics), lê o tooltip do item no hover e avisa se serve na build",
   "main": "src/main/index.js",
   "scripts": {
