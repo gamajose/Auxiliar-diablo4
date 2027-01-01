@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 - 2027-01-01
+
+- Adicionado `AGENTS.md` com ponteiros de navegação (`src/core/`, `src/main/`, `src/renderer/`), comandos de verificação (`npm test`) e invariantes do projeto.
+- Adicionado `GLOSSARY.md` com a linguagem ubíqua do domínio (`Build Profile`, `Build Variant`, `Item Tooltip`, `Item Evaluation`, `Game DB`, `Overlay HUD`).
+
 ## 0.1.0
 
 - Importação de builds do Maxroll (links de planner e de guia) e do Mobalytics, com todas as variantes.
